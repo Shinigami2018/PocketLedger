@@ -1,0 +1,37 @@
+PocketLedger Proprietary Source-Available License
+
+Copyright (c) 2026 Sameen Abrar. All rights reserved.
+
+1. Ownership and Reservation of Rights
+This software, including its source code, documentation, design, and compiled
+binaries ("Software"), is proprietary and owned by the copyright holder. All
+rights not expressly granted below are reserved.
+
+2. Permitted Public Review
+The source code of this Software is made publicly viewable solely for:
+- Reading, inspecting, and auditing the code (including privacy and security
+  review); and
+- Personal, non-commercial educational study.
+
+3. Prohibited Uses (No Commercial Use)
+Without prior written permission from the copyright holder, you may NOT:
+- Use the Software or any portion of its source code for any commercial
+  purpose, including selling, licensing, hosting, offering as a paid or
+  ad-supported service, or incorporating it into a commercial product;
+- Redistribute, publish, sublicense, or make the Software or compiled builds
+  available to third parties; or
+- Create, distribute, or commercialize derivative works or competing
+  applications based on this Software.
+
+4. Third-Party Open-Source Components
+This Software uses third-party open-source packages that remain governed by
+their respective licenses. Full third-party license notices are included in
+the application under Settings > Third-party licenses.
+
+5. Disclaimer of Warranty and Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. THE SOFTWARE DOES NOT
+PROVIDE FINANCIAL, TAX, OR ACCOUNTING ADVICE. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES, DATA LOSS, OR OTHER LIABILITY ARISING
+FROM THE USE OF OR INABILITY TO USE THE SOFTWARE.
