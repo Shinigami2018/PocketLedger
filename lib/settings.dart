@@ -2,6 +2,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:material_ui/material_ui.dart';
 
 import 'appearance.dart';
+import 'eula.dart';
 
 class SettingsButton extends StatelessWidget {
   const SettingsButton({super.key});
@@ -134,27 +135,61 @@ class SettingsPage extends ConsumerWidget {
                       side: BorderSide(color: scheme.outlineVariant),
                     ),
                     clipBehavior: Clip.antiAlias,
-                    child: ListTile(
-                      leading: Icon(
-                        Icons.description_outlined,
-                        color: scheme.primary,
-                      ),
-                      title: const Text(
-                        'Third-party licenses',
-                        style: TextStyle(fontWeight: FontWeight.w600),
-                      ),
-                      subtitle: const Text(
-                        'Open-source notices for bundled packages',
-                      ),
-                      trailing: const Icon(Icons.chevron_right_rounded),
-                      onTap: () => showLicensePage(
-                        context: context,
-                        applicationName: 'PocketLedger',
-                        applicationLegalese:
-                            '© 2026 PocketLedger. All rights reserved.\n'
-                            'Source code is available for public review only; '
-                            'commercial use is prohibited.',
-                      ),
+                    child: Column(
+                      children: [
+                        ListTile(
+                          leading: Icon(
+                            Icons.gavel_outlined,
+                            color: scheme.primary,
+                          ),
+                          title: const Text(
+                            'End User License Agreement',
+                            style: TextStyle(fontWeight: FontWeight.w600),
+                          ),
+                          subtitle: const Text(
+                            'Terms of use and offline data notice',
+                          ),
+                          trailing: const Icon(Icons.chevron_right_rounded),
+                          onTap: () => Navigator.push(
+                            context,
+                            MaterialPageRoute<void>(
+                              builder: (_) => const EulaPage(),
+                            ),
+                          ),
+                        ),
+                        Divider(
+                          height: 1,
+                          indent: 56,
+                          endIndent: 16,
+                          color: scheme.outlineVariant,
+                        ),
+                        ListTile(
+                          leading: Icon(
+                            Icons.description_outlined,
+                            color: scheme.primary,
+                          ),
+                          title: const Text(
+                            'Third-party licenses',
+                            style: TextStyle(fontWeight: FontWeight.w600),
+                          ),
+                          subtitle: const Text(
+                            'Open-source notices for bundled packages',
+                          ),
+                          trailing: const Icon(Icons.chevron_right_rounded),
+                          onTap: () => showLicensePage(
+                            context: context,
+                            applicationName: 'PocketLedger',
+                            applicationIcon: const Padding(
+                              padding: EdgeInsets.only(bottom: 12),
+                              child: AppLogo(size: 56),
+                            ),
+                            applicationLegalese:
+                                '© 2026 PocketLedger. All rights reserved.\n'
+                                'Source code is available for public review only; '
+                                'commercial use is prohibited.',
+                          ),
+                        ),
+                      ],
                     ),
                   ),
                 ],

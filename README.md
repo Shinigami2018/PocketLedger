@@ -51,4 +51,4 @@ For a device smoke test, install the debug APK or run the app with Flutter. Use 
 
 ## License
 
-PocketLedger is proprietary, source-available software. The source code is open for public review and inspection only; commercial use, redistribution, and derivative works are prohibited without written permission. See [LICENSE](LICENSE) for full terms. Third-party open-source notices are available in the app under **Settings → Third-party licenses**.
+PocketLedger is proprietary, source-available software. The source code is open for public review and inspection only; commercial use, redistribution, and derivative works are prohibited without written permission. See [LICENSE](LICENSE) for source code terms and [EULA.md](EULA.md) for the End User License Agreement governing use of the mobile app. Both the EULA and third-party open-source notices are available in the app under **Settings → Legal**.

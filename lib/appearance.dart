@@ -81,3 +81,20 @@ ThemeData ledgerTheme(Accent accent, Brightness brightness) {
     ),
   );
 }
+
+class AppLogo extends StatelessWidget {
+  final double size;
+  const AppLogo({super.key, this.size = 28});
+
+  @override
+  Widget build(BuildContext context) => ClipRRect(
+    borderRadius: BorderRadius.circular(size * .24),
+    child: Image.asset(
+      'assets/logo.png',
+      width: size,
+      height: size,
+      fit: BoxFit.cover,
+      semanticLabel: 'PocketLedger logo',
+    ),
+  );
+}

@@ -118,4 +118,17 @@ void main() {
     expect(find.text('PocketLedger'), findsOneWidget);
     expect(find.textContaining('commercial use is prohibited'), findsOneWidget);
   });
+
+  testWidgets('EULA page opens from settings and displays terms', (t) async {
+    final ledger = Ledger(sqlite3.openInMemory());
+    addTearDown(ledger.db.close);
+    t.view.physicalSize = const Size(360, 740);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    await mount(t, ledger);
+    await openSettings(t);
+    await select(t, 'End User License Agreement');
+    expect(find.text('1. License Grant'), findsOneWidget);
+    expect(find.textContaining('permanently erases'), findsOneWidget);
+  });
 }

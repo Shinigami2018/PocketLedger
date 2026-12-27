@@ -22,11 +22,11 @@ class AccountList extends ConsumerWidget {
     return Scaffold(
       appBar: AppBar(
         actions: const [SettingsButton()],
-        title: Row(
+        title: const Row(
           children: [
-            Icon(Icons.account_balance_wallet_rounded, color: scheme.primary),
-            const SizedBox(width: 8),
-            const Flexible(
+            AppLogo(size: 28),
+            SizedBox(width: 10),
+            Flexible(
               child: Text(
                 'PocketLedger',
                 style: TextStyle(
@@ -51,15 +51,7 @@ class AccountList extends ConsumerWidget {
                 padding: const EdgeInsets.all(32),
                 child: Column(
                   children: [
-                    CircleAvatar(
-                      radius: 48,
-                      backgroundColor: scheme.primaryContainer,
-                      child: Icon(
-                        Icons.account_balance_wallet_outlined,
-                        size: 46,
-                        color: scheme.onPrimaryContainer,
-                      ),
-                    ),
+                    const AppLogo(size: 88),
                     const SizedBox(height: 28),
                     Text(
                       'Your first account',

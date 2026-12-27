@@ -47,8 +47,8 @@ class Dashboard extends ConsumerWidget {
         titleSpacing: 20,
         title: Row(
           children: [
-            Icon(Icons.account_balance_wallet_rounded, color: scheme.primary),
-            const SizedBox(width: 8),
+            const AppLogo(size: 28),
+            const SizedBox(width: 10),
             const Flexible(
               child: Text(
                 'PocketLedger',
