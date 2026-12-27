@@ -184,7 +184,7 @@ class SettingsPage extends ConsumerWidget {
                               child: AppLogo(size: 56),
                             ),
                             applicationLegalese:
-                                '© 2026 PocketLedger. All rights reserved.\n'
+                                '© 2026 Sameen Abrar. All rights reserved.\n'
                                 'Source code is available for public review only; '
                                 'commercial use is prohibited.',
                           ),

@@ -121,7 +121,7 @@ PocketLedger is **proprietary, source-available software**.
 <details>
 <summary><strong>For code reviewers: building &amp; verifying from source</strong></summary>
 
-Requires Flutter 3.50+ (Dart 3.14+). See [AGENTS.md](AGENTS.md) for architecture notes and verification history.
+Requires Flutter 3.50+ (Dart 3.14+).
 
 ```sh
 flutter pub get
