@@ -1,54 +1,134 @@
+<div align="center">
+
+<img src="assets/logo.png" alt="PocketLedger logo" width="96" height="96" />
+
 # PocketLedger
 
-An offline mobile ledger for Android and iOS. See [AGENTS.md](AGENTS.md) for current work, decisions and verification status.
+**Your private, offline personal finance ledger — across banks, mobile wallets, and cash.**
 
-## Run locally
+No bank logins. No cloud tracking. No subscriptions. Everything stays strictly on your phone.
 
-Use Flutter with Dart 3.14 or newer and an Android device or emulator. iOS builds require a Mac with Xcode. Development was tested with Flutter 3.50.1 and Dart 3.14.0 on Windows.
+<p>
+  <a href="https://github.com/Shinigami2018/PocketLedger/releases"><strong>Download Android APK</strong></a>
+  &nbsp;·&nbsp;
+  <a href="#screenshots">Screenshots</a>
+  &nbsp;·&nbsp;
+  <a href="#why-pocketledger">Why PocketLedger</a>
+  &nbsp;·&nbsp;
+  <a href="#privacy--trust">Privacy &amp; Trust</a>
+  &nbsp;·&nbsp;
+  <a href="EULA.md">EULA</a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Platform-Android%20%7C%20iOS-086551?style=flat-square" alt="Android and iOS" />
+  <img src="https://img.shields.io/badge/Storage-100%25%20Offline%20SQLite-086551?style=flat-square" alt="100% Offline SQLite" />
+  <img src="https://img.shields.io/badge/OCR-On--Device%20Only-086551?style=flat-square" alt="On-Device OCR" />
+  <img src="https://img.shields.io/badge/License-Source--Available%20(Non--Commercial)-334155?style=flat-square" alt="Source-Available License" />
+</p>
+
+</div>
+
+---
+
+## Screenshots
+
+<table align="center">
+  <tr>
+    <td align="center" width="25%">
+      <img src="screenshots/dashboard.png" alt="Consolidated Dashboard" width="210" /><br />
+      <strong>Unified Dashboard</strong><br />
+      <sub>Live net worth, account cards &amp; recent activity</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="screenshots/analytics.png" alt="Monthly Analytics and Rollover" width="210" /><br />
+      <strong>Analytics &amp; Rollover</strong><br />
+      <sub>Category breakdown, trends &amp; carry-forward</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="screenshots/ocr_review.png" alt="On-Device Receipt OCR Review" width="210" /><br />
+      <strong>On-Device Receipt OCR</strong><br />
+      <sub>Confidence-checked slip review before saving</sub>
+    </td>
+    <td align="center" width="25%">
+      <img src="screenshots/dashboard_dark.png" alt="Dark Mode Dashboard" width="210" /><br />
+      <strong>Light &amp; Dark Themes</strong><br />
+      <sub>6 accent palettes, saved locally on device</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Why PocketLedger
+
+Most finance apps ask for your bank password, sync your spending history to remote servers, or lock basic budgeting behind monthly fees. **PocketLedger** is built around **complete financial sovereignty** — giving you a fast, clean personal accountant that works anywhere, even in airplane mode.
+
+### All your accounts in one place
+Track unlimited **Bank accounts**, **Mobile Financial Services** (bKash, Nagad, Rocket), **Cash wallets**, **Savings**, and **Multi-currency** balances (`BDT`, `USD`, `EUR`, `GBP`, `INR`, `CAD`, `AUD`, `SGD`, `AED`) with independent currency totals and instant inter-account transfers.
+
+### Scan receipts & payslips — privately on your phone
+Snap a photo or choose a slip from your gallery. PocketLedger’s **on-device OCR** (Google ML Kit on Android, Apple Vision on iOS) reads the merchant, date, currency, line items, and total without uploading a single image to the internet.
+- Built-in **85% confidence gate**: reliable totals pre-fill for one-tap review; blurry or uncertain figures stay blank for manual entry so bad scans never corrupt your ledger.
+- **Nothing is saved automatically**: you always review, edit, pick the account, and confirm.
+
+### Monthly insights & automatic rollover
+- **Zero-effort carry-forward**: unspent funds (or deficits) roll seamlessly into next month’s opening balance — no manual month-end reset required.
+- **Spending breakdown & 6-month trends**: interactive donut chart, top spending categories, itemized drill-downs, and month-over-month comparisons. Internal transfers between your own accounts never inflate your spending charts.
+
+### Clean account ledgers & shareable statements
+Open any account to search transactions, filter by custom date ranges, inspect running balances, and share **CSV** or **PDF** statements straight from your phone.
+- **Revert vs. Delete**: made a typo? **Revert** undoes the entry and restores your balance. Want to tidy history without changing today’s real balance? **Delete** removes the record while preserving the exact balance adjustment.
+- **Full Unicode CSV exports**: Bangla and international text are preserved cleanly in UTF-8 CSV (with automatic spreadsheet formula safety).
+
+### Personalize the look
+Switch anytime between **Light** and **Dark** mode with **6 curated accent colors** (Forest, Ocean, Violet, Rose, Clay, Slate) while keeping each account card’s own color and icon distinct.
+
+---
+
+## Privacy & Trust
+
+Technical guarantees that directly protect your money and privacy:
+
+| Guarantee | What it means for you |
+| --- | --- |
+| **100% Offline-First, Zero-Banking API** | No sign-in, no bank credentials, no analytics trackers, and no cloud sync. Your ledger stays inside local device storage with automatic OS cloud backups disabled. |
+| **On-Device OCR** | Receipt and payslip text recognition runs locally on your phone’s processor — images never leave your device, and temporary picker caches are deleted immediately after reading. |
+| **ACID-Atomic SQLite Storage** | Every transfer is stored as one atomic record updating both accounts together. Even if the app closes unexpectedly mid-write, your balances cannot go out of sync. |
+| **Exact Integer Arithmetic** | Amounts are stored in exact minor units (cents/poisha) instead of floating-point decimals, eliminating rounding drift across months and statements. |
+| **Publicly Auditable Code & Signed Releases** | The source code is open for public inspection so anyone can verify these privacy claims. Official Android APKs are cryptographically signed and shipped with **SHA-256 checksums** (`SHA256SUMS.txt`). |
+
+> **Important data note:** Because PocketLedger has no cloud sync and disables OS cloud backup for privacy, uninstalling the app or resetting your device permanently erases your local ledger. Export CSV/PDF statements whenever you want copies for your records.
+
+---
+
+## Download
+
+- **Android:** Download the latest signed APK from [**GitHub Releases**](https://github.com/Shinigami2018/PocketLedger/releases) (verify integrity with the attached `SHA256SUMS.txt`).
+- **iOS:** Native Apple Vision OCR and iOS project files are included; iOS builds require macOS and Xcode.
+
+---
+
+## License & Legal
+
+PocketLedger is **proprietary, source-available software**.
+- **Source code:** Open for public review, privacy/security inspection, and personal educational reading. Commercial use, redistribution, and derivative works are prohibited without written permission. See [**LICENSE**](LICENSE).
+- **Mobile app terms:** Use of the compiled app is governed by the [**End User License Agreement (EULA)**](EULA.md), also readable in-app under **Settings → Legal**.
+- **Third-party packages:** Open-source notices for bundled libraries are included in-app under **Settings → Legal → Third-party licenses**.
+
+---
+
+<details>
+<summary><strong>For code reviewers: building &amp; verifying from source</strong></summary>
+
+Requires Flutter 3.50+ (Dart 3.14+). See [AGENTS.md](AGENTS.md) for architecture notes and verification history.
 
 ```sh
 flutter pub get
-flutter devices
-flutter run
-```
-
-## Use the ledger
-
-Open the gear icon on the dashboard or first-account screen to choose **Light** or **Dark** and one of six theme colors. Changes apply immediately and are saved on the device. Account colors remain independent.
-
-1. Add an account with an opening balance. BDT is the default. Amounts accept up to two decimal places.
-2. The dashboard shows one balance per currency. Swipe through accounts or select **View all**. The latest ten entries appear in date order with each transfer shown once. Pull down to refresh.
-3. Tap **New entry** on the dashboard to record income, an expense or a transfer. Choose the source account and check the currency. Transfers require a different destination in the same currency. Close the sheet to discard a draft.
-4. Tap a card to open that account or a recent entry to open its source ledger. Tap an entry in the ledger to edit, delete or revert it. Use **All dates** to set an inclusive date range. Search narrows the displayed entries while preserving their actual running balances.
-5. Use the account menu to share a CSV or PDF statement. Exports include every entry in the selected period, regardless of the search term. CSV preserves Unicode. Use CSV if the built-in PDF font cannot represent the text.
-
-**Delete entry** removes the record from history while keeping balances unchanged. For transfers this removes the record on both sides. Only the signed balance adjustment and its position in time remain, so visible transactions alone may no longer explain the balance. **Revert entry** removes the record and undoes the saved amount. Choose this for mistakes before deleting anything.
-
-**Delete account** removes the account and its entries directly. Each surviving account keeps its side of any transfer in the Transfer category.
-
-## Monthly analytics
-
-Tap **Analytics** on the dashboard balance card. Choose a currency when the ledger has more than one. Use the arrows to move a month at a time, or tap the month name to jump to a month and year. Tap a category to see its expenses. The five largest categories appear first. Tap a bar in the six-month chart to open that month.
-
-Reports use the dates entered in the ledger and local calendar months. The carry-forward amount is the next month's opening balance, including any deficit. The current month's figure changes as you record entries. No manual reset or rollover transaction is needed. Backdated edits update later months automatically.
-
-Each currency starts from the undated opening balances of its existing accounts, as in account statements. Transfers between these accounts do not affect income or spending. Preserved effects of deleted entries and transfers involving a deleted account appear as net balance adjustments. These affect rollover but are excluded from spending charts.
-
-The SQLite database lives in the app support folder. There is no sign-in or cloud sync. Uninstalling may erase local data. Statements are for reporting and cannot be imported as backups.
-
-## Verify
-
-```sh
 flutter analyze
 flutter test
 dart run tool/benchmark.dart
 flutter build apk --debug
 ```
 
-The benchmark creates a disposable file-backed SQLite database with synthetic records. It times a transfer, both balances and the source history. It excludes rendering and platform sharing.
-
-For a device smoke test, install the debug APK or run the app with Flutter. Use synthetic accounts with 100.00 and 0.00 opening balances. Transfer 25.55, restart offline and check for 74.45 and 25.55. Edit the incoming transfer, compare both statements, then revert the entry and verify that both opening balances return. Repeat with Delete entry and verify both balances stay at 74.45 and 25.55. Check the native share sheet with CSV and PDF separately.
-
-## License
-
-PocketLedger is proprietary, source-available software. The source code is open for public review and inspection only; commercial use, redistribution, and derivative works are prohibited without written permission. See [LICENSE](LICENSE) for source code terms and [EULA.md](EULA.md) for the End User License Agreement governing use of the mobile app. Both the EULA and third-party open-source notices are available in the app under **Settings → Legal**.
+</details>
