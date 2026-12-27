@@ -2,7 +2,7 @@
 
 **Last updated:** 2026-12-28
 
-This End User License Agreement ("Agreement") is a legal agreement between you ("User") and **[Your Name or Company]** ("Developer") governing your installation and use of the **PocketLedger** mobile application ("App").
+This End User License Agreement ("Agreement") is a legal agreement between you ("User") and **Sameen Abrar** ("Developer") governing your installation and use of the **PocketLedger** mobile application ("App").
 
 By downloading, installing, or using PocketLedger, you agree to be bound by the terms of this Agreement. If you do not agree, do not install or use the App.
 
@@ -51,4 +51,4 @@ TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE DEVELOP
 The Developer may release updates or discontinue the App at any time without obligation. This Agreement remains effective until terminated. Your rights under this Agreement terminate automatically if you breach any of its terms, upon which you must stop using and uninstall the App.
 
 ## 11. Contact
-For questions, commercial licensing inquiries, or legal notices, contact **[Your Name or Company]** at **[contact@yourdomain.com]**.
+For questions, commercial licensing inquiries, or legal notices, contact **Sameen Abrar** at **sameenpcc2018@gmail.com**.
